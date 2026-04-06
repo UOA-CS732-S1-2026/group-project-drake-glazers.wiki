@@ -1,9 +1,9 @@
 # Meeting Minutes
 
-**Type:** Sprint Planning. 
-**Attendees:** @, @member2. 
-**Facilitator:** @name. 
-**Duration:** X mins. 
+**Type:** Sprint Planning<br> 
+**Attendees:** @, @member2<br> 
+**Facilitator:** @name <br>
+**Duration:** X mins <br>
 
 ## Agenda
 1. Item one
