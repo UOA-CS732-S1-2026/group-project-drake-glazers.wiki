@@ -7,3 +7,5 @@
 - **Team**
   - [[Team Roster]]
   - [[Roles & Responsibilities]]
+- [[Database Schema]]
+- [[Application Pages]]
