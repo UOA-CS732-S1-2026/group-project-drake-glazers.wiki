@@ -5,5 +5,5 @@
   - [[Meeting Minutes Template]]
   - [[Meetings‐04‐04‐2026‐Sprint‐Kickoff]]
 - **Team**
-  - [[Team Roster & Assignments]]
+  - [[Team Roster]]
   - [[Roles & Responsibilities]]
