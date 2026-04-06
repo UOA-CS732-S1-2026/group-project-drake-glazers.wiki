@@ -1,9 +1,11 @@
 # Project Wiki
 
-- [Home](Home)
+- [[Home]]
 - **Meetings**
-  - [Meeting Minutes Template](Meeting-Minutes-Template)
-  - [Apr 4 - Sprint Kickoff](Meetings-04-04-2026-Sprint-Kickoff)
+  - [[Meeting Minutes Template]]
+  - [4 Apr - Sprint Kickoff]]
 - **Team**
-  - [Team Roster](Team-Roster)
-  - [Roles & Responsibilities](Roles-&-Responsibilities)
+  - [[Team Roster]]
+  - [[Roles & Responsibilities]]
+
+
