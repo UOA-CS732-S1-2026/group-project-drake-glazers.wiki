@@ -1,4 +1,4 @@
-# Meeting Minutes – [DATE]
+# Meeting Minutes
 
 **Type:** [Sprint Planning / Standup / Retro / Ad-hoc] <br>
 **Attendees:** @member1, @member2 <br>
