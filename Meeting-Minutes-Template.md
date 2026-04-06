@@ -15,10 +15,10 @@
 | ...   | ...     | ...      |
 
 ## Action Items
-| # | Task | Assignee | Due Date | Status |
-|---|------|----------|----------|--------|
-| 1 | ...  | @name    | YYYY-MM-DD | ⬜ Open |
-| 2 | ...  | @name    | YYYY-MM-DD | ⬜ Open |
+| # | Task | Assignee | 
+|---|------|----------|
+| 1 | ...  | @name    |
+| 2 | ...  | @name    |
 
 ## Parking Lot
 - Items deferred to future meetings
