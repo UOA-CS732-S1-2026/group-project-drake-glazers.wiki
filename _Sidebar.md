@@ -3,7 +3,7 @@
 - [[Home]]
 - **Meetings**
   - [[Meeting Minutes Template]]
-  - [[Meetings-04-04-2026-Initial-Kickoff]]
+  - [[Meetings‐04‐04‐2026‐Sprint‐Kickoff]
 - **Tasks**
   - [[Task Breakdown]]
   - [[Sprint Backlog]]
