@@ -1,9 +1,9 @@
-# Meeting Minutes – 04/04/2026
+# Meeting Minutes
 
-**Type:** Sprint Planning
-**Attendees:** @, @member2
-**Facilitator:** @name
-**Duration:** X mins
+**Type:** Sprint Planning. 
+**Attendees:** @, @member2. 
+**Facilitator:** @name. 
+**Duration:** X mins. 
 
 ## Agenda
 1. Item one
