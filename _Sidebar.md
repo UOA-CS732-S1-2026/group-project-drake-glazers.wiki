@@ -3,9 +3,7 @@
 - [[Home]]
 - **Meetings**
   - [[Meeting Minutes Template]]
-  - [[4 Apr - Sprint Kickoff]]
+  - [[Meetings‐04‐04‐2026‐Sprint‐Kickoff]]
 - **Team**
   - [[Team Roster]]
   - [[Roles & Responsibilities]]
-
-
