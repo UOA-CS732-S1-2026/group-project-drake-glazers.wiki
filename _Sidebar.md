@@ -9,3 +9,4 @@
   - [[Roles & Responsibilities]]
 - [[Database Schema]]
 - [[Application Pages]]
+- [[Git Etiquette]]
