@@ -1,5 +1,3 @@
-# Git Etiquette
- 
 This document outlines the version control conventions our team follows. Sticking to these conventions keeps our history readable, our reviews efficient, and our `main` branch stable.
  
 ---
