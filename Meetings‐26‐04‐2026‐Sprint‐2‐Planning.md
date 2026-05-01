@@ -20,4 +20,4 @@
 | Planning current sprint tickets| Discussed what backend and frontend features to focus on | Created tickets during the meeting and assigned them to everyone|
 
 ## Next Meeting
-- **26-04-2026**
+- **01-05-2026**
