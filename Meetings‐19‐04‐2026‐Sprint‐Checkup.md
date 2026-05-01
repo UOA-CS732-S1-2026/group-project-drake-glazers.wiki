@@ -24,4 +24,4 @@ It has been 2 weeks since the sprint kickoff. We assigned tickets to each person
 - Media Storage Functionality
 
 ## Next Meeting
-- **Date: 26-04-2026** ...
+- **26-04-2026**
