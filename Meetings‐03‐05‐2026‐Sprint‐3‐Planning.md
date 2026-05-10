@@ -1,6 +1,5 @@
 # Meeting Minutes
 
-**Date:** 30-04-2026<br>
 **Type:** Sprint Planning<br>
 **Attendees:** Dave, Milan, Jerry, Oshan, Arnav, Harry, Dhruv<br>
 **Facilitator:** Dave<br>
