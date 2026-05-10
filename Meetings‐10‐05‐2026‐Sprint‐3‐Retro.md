@@ -1,6 +1,5 @@
 # Meeting Minutes
 
-**Date:** 10-05-2026<br>
 **Type:** Sprint Retrospective<br>
 **Attendees:** Dave, Milan, Jerry, Oshan, Dhruv<br>
 **Facilitator:** Dave<br>
