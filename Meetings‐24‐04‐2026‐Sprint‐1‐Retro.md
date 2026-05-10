@@ -1,7 +1,6 @@
 # Meeting Minutes
 
-**Date:** 24-04-2026<br>
-**Type:** Sprint 1 Retrospective<br>
+**Type:** Sprint 1 Retro<br>
 **Attendees:** Dave, Milan, Jerry, Oshan, Arnav, Dhruv<br>
 **Facilitator:** Dave<br>
 **Duration:** 30 mins<br>
