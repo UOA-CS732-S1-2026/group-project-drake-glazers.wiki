@@ -1,6 +1,6 @@
 # Meeting Minutes
 
-**Type:** Sprint 1 Retro<br>
+**Type: Retro<br>
 **Attendees:** Dave, Milan, Jerry, Oshan, Arnav, Dhruv<br>
 **Facilitator:** Dave<br>
 **Duration:** 30 mins<br>
