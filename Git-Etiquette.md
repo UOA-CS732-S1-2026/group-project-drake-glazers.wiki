@@ -8,10 +8,17 @@ The team follows **GitHub Flow**. Every issue we work on falls into one of four 
  
 | Type | Purpose |
 |------|---------|
-| `feat` | A new feature |
-| `bug` | A bug fix |
+| `build` | Changes that affect the build system or external dependencies |
 | `chore` | Maintenance work (dependency bumps, config, tooling) |
-| `improvement` | An enhancement to existing functionality |
+| `ci` | Changes to CI configuration files and scripts |
+| `docs` | Documentation only changes |
+| `feat` | A new feature |
+| `fix` | A bug fix |
+| `perf` | A code change that improves performance |
+| `refactor` | A code change that neither fixes a bug nor adds a feature |
+| `revert` | Reverts a previous commit |
+| `style` | Changes that do not affect the meaning of the code (formatting, whitespace, etc.) |
+| `test` | Adding missing tests or correcting existing tests |
  
 ### Workflow
  
