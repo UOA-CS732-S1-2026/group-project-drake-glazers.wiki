@@ -6,7 +6,7 @@
 **Duration:** 30 mins <br>
 
 ### Notes:
-It has been 2 weeks since the sprint kickoff. We assigned tickets to each person and expected them to complete them during the 2 weeks of the holiday, meaning our sprint length for this sprint is 2 weeks; all subsequent sprints will return to 1 week. 
+It has been 2 weeks since the sprint kickoff. We assigned tickets to each person and expected them to complete them during the 2 weeks of the holiday + first week back from uni, meaning our sprint length for this sprint is 3 weeks; all subsequent sprints will return to 1 week. 
 
 ## Agenda
 1. Discuss everyone's tickets
@@ -24,4 +24,4 @@ It has been 2 weeks since the sprint kickoff. We assigned tickets to each person
 - Media Storage Functionality
 
 ## Next Meeting
-- **26-04-2026**
+- **24-04-2026**
