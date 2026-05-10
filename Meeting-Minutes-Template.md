@@ -20,9 +20,6 @@
 | 1 | ...  | @name    |
 | 2 | ...  | @name    |
 
-## Parking Lot
-- Items deferred to future meetings
-
 ## Next Meeting
 - **Date:** ...
 - **Agenda items to carry over:** ...
