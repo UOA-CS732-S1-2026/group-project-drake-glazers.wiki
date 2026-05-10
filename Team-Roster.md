@@ -7,6 +7,6 @@
 | Jerry Kim  | Jerry Kim | pkim777@aucklanduni.ac.nz  |
 | Harry Ma   | Harry Ma | hma481@aucklanduni.ac.nz  |
 | Oshan Premkumar   | OshanNz | opre469@aucklanduni.ac.nz  |
-| Dhruv Sawant   |  | dsaw164@aucklanduni.ac.nz  |
+| Dhruv Sawant   | dsaw04 | dsaw164@aucklanduni.ac.nz  |
 | Milan Ahuja   | milanahuja1 | hmahu925@aucklanduni.ac.nz  |
  
