@@ -27,8 +27,8 @@
   | Job | What it does |
   |-----|-------------|
   | **Lint** | Installs deps, runs `npm run lint` for client and server, then `check-env` to validate   server env vars |
-  | **Test** | Spins up a Postgres container, generates the Prisma client, runs the full server test suite (`npm test`) |
-  | **Test Client** | Runs the client-side test suite |
+  | **Test** | Spins up a Postgres container, generates the Prisma client, runs the full server test suite (`npm test` from root) |
+  | **Test Client** | Runs the client-side test suite (`npm test` from root) |
   | **Build Server** | Generates the Prisma client and compiles the server TypeScript (`npm run build`) |
   | **Prisma** | Validates the schema with `prisma validate` and checks migrations are in sync using `prisma migrate diff` — fails if there's drift |
 
