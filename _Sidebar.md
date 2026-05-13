@@ -15,8 +15,8 @@
   - [[Meetings‐08‐05‐2026‐Sprint‐3‐Retro]]
   - [[Meetings‐10‐05‐2026‐Sprint‐4‐Planning]]
 - **Technical Documentation**
-  - [[Database Schema]]
   - [[Application Pages]]
+  - [[Database Schema]]
   - [[Git Etiquette]]
 - **Resources**
   - [[System Architecture Overview]]
