@@ -1,16 +1,22 @@
-# Project Wiki
+# Memoriez Project Wiki
 
-Welcome to the project wiki. This space contains all key project documentation, meeting notes, team information, technical references, and development guidelines.
+Welcome to the **Memoriez** project wiki for the Drake Glazers COMPSCI 732 group project.
 
-Use this homepage as the main starting point for navigating the project.
+Memoriez is a full-stack travel memory app that helps users capture memories at real-world locations, attach media, revisit past experiences on a map, share memories with friends, and organise saved places or memories into collections.
+
+Use this wiki as the main reference point for project context, sprint notes, team responsibilities, technical documentation, and development practices.
 
 ---
 
 ## Quick Links
 
-### Project Overview
+### Project
 - [Home](Home)
 - [References](References)
+
+### Team
+- [Team Roster](Team-Roster)
+- [Roles & Responsibilities](Roles-&-Responsibilities)
 
 ### Meetings
 - [Meeting Minutes Template](Meeting-Minutes-Template)
@@ -23,81 +29,112 @@ Use this homepage as the main starting point for navigating the project.
 - [Meeting 08-05-2026 - Sprint 3 Retro](Meetings-08-05-2026-Sprint-3-Retro)
 - [Meeting 10-05-2026 - Sprint 4 Planning](Meetings-10-05-2026-Sprint-4-Planning)
 
-### Team
-- [Team Roster](Team-Roster)
-- [Roles & Responsibilities](Roles-&-Responsibilities)
-
 ### Technical Documentation
-- [Database Schema](Database-Schema)
 - [Application Pages](Application-Pages)
+- [Database Schema](Database-Schema)
 - [Git Etiquette](Git-Etiquette)
 
 ---
 
 ## Project Summary
 
-This project wiki is used to keep all project information organised and accessible for the team. It includes meeting records, team roles, technical documentation, and development practices.
+**Memoriez** is a location-based memory application built with an Expo React Native client and an Express/TypeScript backend.
 
-The goal of this wiki is to make it easy for any team member to quickly understand:
+The app allows users to:
 
-- what has been discussed
-- what decisions have been made
-- who is responsible for each area
-- how the application is structured
-- how the team should work with Git and documentation
+- create memories tied to latitude and longitude coordinates
+- upload photos and videos to memories
+- view memories as pins on an interactive Mapbox map
+- manage public, friends-only, and private memory visibility
+- search for users and manage friends, requests, and blocked users
+- save memories into named collections
+- create travel lists or wishlists of places
+- receive anniversary-style memory notifications
+
+The main goal of the project is to provide a mobile-first experience for recording, revisiting, and sharing meaningful travel memories.
+
+---
+
+## Technical Overview
+
+| Area | Technology |
+|---|---|
+| Client | React Native, Expo, Expo Router, NativeWind |
+| Backend | Node.js, Express, TypeScript |
+| Database | PostgreSQL with Prisma |
+| Authentication | Clerk |
+| Media Storage | Supabase Storage |
+| Maps | Mapbox |
+| Data Fetching | TanStack Query |
+| State Management | Zustand |
+| Testing | Vitest, Supertest |
+| Deployment | Fly.io server deployment |
+
+The repository is split into two main applications:
+
+| Directory | Purpose |
+|---|---|
+| `client/` | Expo React Native app |
+| `server/` | Express API, Prisma schema, tests, jobs, and deployment config |
+
+---
+
+## Core App Areas
+
+| Area | Description |
+|---|---|
+| Memories | Create, edit, view, and delete location-based memories |
+| Media | Attach images, videos, and other media to memories |
+| Map | Display memories as interactive Mapbox pins |
+| Explore | Discover public memories from other users |
+| Friends | Search users, send requests, accept requests, remove friends, and block users |
+| Saved Collections | Save public memories into personal collections |
+| Lists | Create lists of places with notes and images |
+| Profile | Manage display name, bio, avatar, and personal stats |
+| Notifications | Store device tokens and support memory anniversary reminders |
 
 ---
 
 ## Meeting Documentation
 
-All project meetings should be recorded using the [Meeting Minutes Template](Meeting-Minutes-Template).
+All meetings should use the [Meeting Minutes Template](Meeting-Minutes-Template).
 
-Each meeting page should include:
+Each meeting page should record:
 
 - date and time
 - attendees
 - meeting purpose
+- sprint context
 - discussion points
 - decisions made
 - action items
+- blockers
 - next steps
 
-This helps the team track progress across each sprint and makes it easier to refer back to previous decisions.
+Meeting notes should be written clearly enough that a team member who missed the meeting can understand what changed and what they need to do next.
 
 ---
 
-## Team Information
+## Team Documentation
 
-The team section contains details about the project members and their responsibilities.
+The team pages document who is working on the project and how responsibilities are divided.
 
 Start here:
 
 - [Team Roster](Team-Roster)
 - [Roles & Responsibilities](Roles-&-Responsibilities)
 
-This section should be kept up to date whenever team responsibilities change.
+Keep these pages updated when ownership changes, especially for backend routes, frontend screens, database work, testing, deployment, and documentation.
 
 ---
 
-## Technical Documentation
+## Development Documentation
 
-The technical documentation section explains how the application is structured and how the team should work on the codebase.
+The technical pages should explain how the app is built and how contributors should work on it.
 
 Important pages:
 
-- [Database Schema](Database-Schema) — database tables, relationships, and structure
-- [Application Pages](Application-Pages) — list of main pages/screens in the app
-- [Git Etiquette](Git-Etiquette) — branching, commits, pull requests, and merge process
-
----
-
-## Suggested Wiki Structure
-
-| Section | Purpose |
-|---|---|
-| Meetings | Track discussions, decisions, sprint planning, and retrospectives |
-| Team | Document members, roles, and responsibilities |
-| Database Schema | Explain the database design and relationships |
-| Application Pages | Describe app screens, features, and user flows |
-| Git Etiquette | Keep development workflow consistent |
-| References | Store information about complicated functionality within the application |
+- [Application Pages](Application-Pages) — main screens, routes, and user flows
+- [Database Schema](Database-Schema) — Prisma models, relationships, and important constraints
+- [Git Etiquette](Git-Etiquette) — branch naming, commit style, pull requests, and merge expectations
+- [References](References) — notes for complex features, APIs, third-party services, and implementation decisions
