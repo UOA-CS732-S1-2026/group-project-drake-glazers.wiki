@@ -22,4 +22,5 @@
   - [[Clerk — Authentication]]
   - [[API Client — useApiClient]]
   - [[TanStack Query — Data Fetching]]
+  - [[Media Upload & Management Flow]]
   - [[Memory Anniversary Notifications]]
