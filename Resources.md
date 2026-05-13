@@ -8,26 +8,27 @@ Memoriez is split into three independently deployed layers: a React Native mobil
 │          React Native / Expo (iOS + Android)                │
 │          Web build served via Vercel                        │
 │                                                             │
-│  ┌──────────────┐  ┌─────────────────┐  ┌───────────────┐  │
-│  │ expo-router  │  │ TanStack Query  │  │    Zustand    │  │
-│  │  (routing)   │  │ (server state)  │  │  (UI state)   │  │
-│  └──────────────┘  └────────┬────────┘  └───────────────┘  │
-│                             │ useApiClient (fetch + JWT)    │
+│  ┌──────────────┐  ┌─────────────────┐  ┌───────────────┐   │
+│  │ expo-router  │  │ TanStack Query  │  │    Zustand    │   │
+│  │  (routing)   │  │ (server state)  │  │  (UI state)   │   │
+│  └──────────────┘  └────────┬────────┘  └───────────────┘   │
+│                             │                               │
+│          useApiClient (fetch + JWT)                         │
 └─────────────────────────────┼───────────────────────────────┘
-                              │ HTTPS  (EXPO_PUBLIC_API_URL)
+                              │ HTTPS (EXPO_PUBLIC_API_URL)
                               ▼
-┌─────────────────────────────────────────────────────────────┐
-│                        SERVER                               │
-│         Node.js + Express — deployed on Fly.io (syd)        │
-│                                                             │
+┌────────────────────────────────────────────────────────────┐
+│                        SERVER                              │
+│         Node.js + Express — deployed on Fly.io (syd)       │
+│                                                            │
 │  ┌──────────────┐  ┌──────────────┐  ┌──────────────────┐  │
-│  │ Clerk JWT    │  │   Zod        │  │  Prisma ORM      │  │
-│  │ middleware   │  │  validation  │  │  (query builder) │  │
+│  │ Clerk JWT    │  │     Zod      │  │   Prisma ORM     │  │
+│  │ middleware   │  │  validation  │  │ (query builder)  │  │
 │  └──────────────┘  └──────────────┘  └────────┬─────────┘  │
 └───────────────────────────────────────────────┼────────────┘
-                    ┌──────────────────────────┐ │
-                    │                          │ │
-                    ▼                          ▼ │
+                                                │
+                    ┌───────────────────────────┴───────────┐
+                    ▼                                       ▼
 ┌───────────────────────────┐   ┌─────────────────────────────┐
 │       SUPABASE DB         │   │      SUPABASE STORAGE       │
 │   PostgreSQL (managed)    │   │   Object storage (S3-like)  │
