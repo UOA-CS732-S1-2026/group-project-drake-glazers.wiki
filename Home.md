@@ -73,7 +73,7 @@ The main goal of the project is to provide a mobile-first experience for recordi
 | Maps | Mapbox |
 | Data Fetching | TanStack Query |
 | State Management | Zustand |
-| Testing | Vitest, Supertest, jest |
+| Testing | Vitest, Supertest, Jest |
 | Deployment | Fly.io server deployment |
 
 The repository is split into two main applications:
