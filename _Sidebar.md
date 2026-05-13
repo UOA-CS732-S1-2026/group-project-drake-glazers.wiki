@@ -17,4 +17,9 @@
 - [[Database Schema]]
 - [[Application Pages]]
 - [[Git Etiquette]]
-- [[Resources]]
+- **Resources**
+  - [[System Architecture Overview]]
+  - [[Clerk — Authentication]]
+  - [[API Client — useApiClient]]
+  - [[TanStack Query — Data Fetching]]
+  - [[Memory Anniversary Notifications]]
