@@ -14,9 +14,10 @@
   - [[Meetings‐03‐05‐2026‐Sprint‐3‐Planning]]
   - [[Meetings‐08‐05‐2026‐Sprint‐3‐Retro]]
   - [[Meetings‐10‐05‐2026‐Sprint‐4‐Planning]]
-- [[Database Schema]]
-- [[Application Pages]]
-- [[Git Etiquette]]
+- **Technical Documentation**
+  - [[Database Schema]]
+  - [[Application Pages]]
+  - [[Git Etiquette]]
 - **Resources**
   - [[System Architecture Overview]]
   - [[Clerk — Authentication]]
