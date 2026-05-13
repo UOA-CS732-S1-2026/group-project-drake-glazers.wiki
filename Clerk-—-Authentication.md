@@ -1,5 +1,3 @@
-## Clerk — Authentication
-
 Clerk handles user sign-in, sign-up, and session management. It is configured in `app/_layout.tsx`.
 
 ### How it works
