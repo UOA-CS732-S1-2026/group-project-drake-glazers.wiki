@@ -1,6 +1,9 @@
 # Project Wiki
 
 - [[Home]]
+- **Team**
+  - [[Team Roster]]
+  - [[Roles & Responsibilities]]
 - **Meetings**
   - [[Meeting Minutes Template]]
   - [[Meetings‐04‐04‐2026‐Sprint‐Kickoff]]
@@ -11,9 +14,6 @@
   - [[Meetings‐03‐05‐2026‐Sprint‐3‐Planning]]
   - [[Meetings‐08‐05‐2026‐Sprint‐3‐Retro]]
   - [[Meetings‐10‐05‐2026‐Sprint‐4‐Planning]]
-- **Team**
-  - [[Team Roster]]
-  - [[Roles & Responsibilities]]
 - [[Database Schema]]
 - [[Application Pages]]
 - [[Git Etiquette]]
