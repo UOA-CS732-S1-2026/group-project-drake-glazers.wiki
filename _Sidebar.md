@@ -17,4 +17,4 @@
 - [[Database Schema]]
 - [[Application Pages]]
 - [[Git Etiquette]]
-- [[References]]
+- [[Resources]]
