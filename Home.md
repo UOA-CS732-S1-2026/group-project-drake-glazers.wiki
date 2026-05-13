@@ -19,14 +19,14 @@ Use this wiki as the main reference point for project context, sprint notes, tea
 
 ### Meetings
 - [Meeting Minutes Template](Meeting-Minutes-Template)
-- [Meeting 04-04-2026 - Sprint Kickoff](Meetings-04-04-2026-Sprint-Kickoff)
-- [Meeting 19-04-2026 - Sprint 1 Standup](Meetings-19-04-2026-Sprint-1-Standup)
-- [Meeting 24-04-2026 - Sprint 1 Retro](Meetings-24-04-2026-Sprint-1-Retro)
-- [Meeting 26-04-2026 - Sprint 2 Planning](Meetings-26-04-2026-Sprint-2-Planning)
-- [Meeting 01-05-2026 - Sprint 2 Retro](Meetings-01-05-2026-Sprint-2-Retro)
-- [Meeting 03-05-2026 - Sprint 3 Planning](Meetings-03-05-2026-Sprint-3-Planning)
-- [Meeting 08-05-2026 - Sprint 3 Retro](Meetings-08-05-2026-Sprint-3-Retro)
-- [Meeting 10-05-2026 - Sprint 4 Planning](Meetings-10-05-2026-Sprint-4-Planning)
+- [[Meetings‐04‐04‐2026‐Sprint‐Kickoff]]
+- [[Meetings‐19‐04‐2026‐Sprint‐1‐Standup]] 
+- [[Meetings‐24‐04‐2026‐Sprint‐1‐Retro]]
+- [[Meetings‐26‐04‐2026‐Sprint‐2‐Planning]]
+- [[Meetings‐01‐05‐2026‐Sprint‐2‐Retro]]
+- [[Meetings‐03‐05‐2026‐Sprint‐3‐Planning]]
+- [[Meetings‐08‐05‐2026‐Sprint‐3‐Retro]]
+- [[Meetings‐10‐05‐2026‐Sprint‐4‐Planning]]
 
 ### Technical Documentation
 - [Application Pages](Application-Pages)
