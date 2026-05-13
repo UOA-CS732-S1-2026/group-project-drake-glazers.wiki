@@ -12,7 +12,6 @@ Use this wiki as the main reference point for project context, sprint notes, tea
 
 ### Project
 - [Home](Home)
-- [References](References)
 
 ### Team
 - [Team Roster](Team-Roster)
