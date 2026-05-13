@@ -143,4 +143,4 @@ Important pages:
 - [Application Pages](Application-Pages) — main screens, routes, and user flows
 - [Database Schema](Database-Schema) — Prisma models, relationships, and important constraints
 - [Git Etiquette](Git-Etiquette) — branch naming, commit style, pull requests, and merge expectations
-- [References](References) — notes for complex features, APIs, third-party services, and implementation decisions
+- [Resources] — notes for complex features, APIs, third-party services, and implementation decisions
