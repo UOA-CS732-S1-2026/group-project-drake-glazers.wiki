@@ -60,3 +60,28 @@ const { data: memory } = useQuery({
   queryKey: ['memories', id],
   queryFn: () => api.get(`/memories/${id}`),
 });
+
+## Media Upload & Management Flow
+
+### Upload Flow
+
+    POST /api/media/upload-url
+    { mediaType, fileExt }
+            │
+            ▼
+    Validate mediaType + extension combo
+    Generate path: memories/{userId}/{uuid}.{ext}
+            │
+            ▼
+    createSignedUploadUrl()
+            │
+            ▼
+    Return { signedUrl, token, path } to client
+            │
+            ▼
+    Client: PUT signedUrl (file bytes) ──────────────► Supabase Storage
+                                                       - Enforce 50MB limit
+                                                       - Enforce MIME types
+                                                            │
+                                                            ▼
+                                                          200 OK
