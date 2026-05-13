@@ -34,6 +34,13 @@ Use this wiki as the main reference point for project context, sprint notes, tea
 - [Database Schema](Database-Schema)
 - [Git Etiquette](Git-Etiquette)
 
+### Resources
+  - [[System Architecture Overview]]
+  - [[Clerk — Authentication]]
+  - [[API Client — useApiClient]]
+  - [[TanStack Query — Data Fetching]]
+  - [[Media Upload & Management Flow]]
+  - [[Memory Anniversary Notifications]]
 ---
 
 ## Project Summary
