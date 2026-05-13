@@ -40,6 +40,7 @@ Use this wiki as the main reference point for project context, sprint notes, tea
   - [[TanStack Query — Data Fetching]]
   - [[Media Upload & Management Flow]]
   - [[Memory Anniversary Notifications]]
+  - [[CI/CD Pipeline]]
 ---
 
 ## Project Summary
